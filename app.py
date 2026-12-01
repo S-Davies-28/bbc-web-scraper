@@ -15,7 +15,7 @@ tech_headings = soup.select('a[href*="/news/"] span[aria-hidden="false"]')
 world_headings = soup2.select('a[href*="/news/"] span[aria-hidden="false"]')
 uk_headings = soup3.select('a[href*="/news/"] span[aria-hidden="false"]')
 
-file = open("scraped_quotes.csv", "w")
+file = open("bbc_headlines.csv", "w", newline="", encoding="utf-8")
 writer = csv.writer(file)
 
 writer.writerow(["Technology News", "World News", "UK News"])
